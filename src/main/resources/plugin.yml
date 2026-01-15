@@ -1,0 +1,20 @@
+name: VulcanoSell
+main: net.mathias.vulcanoSell.SellPlugin
+version: 1.0.0
+api-version: '1.21'
+author: Mathias
+depend: [Vault]
+
+commands:
+  sell:
+    description: Öffnet das Verkaufs-Inventar oder generiert die Preisliste
+    usage: /sell [genconfig]
+    permission: vulcanosmp.sell
+
+permissions:
+  vulcanosmp.sell:
+    description: Erlaubt /sell zu benutzen
+    default: true
+  vulcanosmp.sell.admin:
+    description: Erlaubt /sell genconfig
+    default: op
